@@ -1,0 +1,15 @@
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/data/trace_notes.db
+      SEED_DEMO_DATA: "false"
+      AI_API_KEY: ${AI_API_KEY:-}
+      CORS_ORIGINS: http://localhost:5173,http://localhost:4173
+    volumes:
+      - trace-notes-data:/app/data
+
+volumes:
+  trace-notes-data:

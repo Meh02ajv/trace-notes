@@ -1,0 +1,14 @@
+{
+  "name":"Trace Notes",
+  "short_name":"Trace Notes",
+  "id":"/",
+  "start_url":"/#/app",
+  "scope":"/",
+  "display":"standalone",
+  "background_color":"#FAFAF7",
+  "theme_color":"#1D4E89",
+  "description":"Lecture and meeting intelligence with source-linked answers.",
+  "icons":[
+    {"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

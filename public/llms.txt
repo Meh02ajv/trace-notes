@@ -1,0 +1,14 @@
+# Trace Notes
+
+Trace Notes converts permitted lecture and meeting recordings or uploads into source-linked transcripts, summaries and answers. Every generated claim is intended to link to a transcript passage and timestamp.
+
+## Public pages
+- / — Product overview
+- /pricing/ — Plan descriptions; prices are not yet published
+- /privacy/ — Privacy policy
+- /terms/ — Terms and conditions
+- /cookies/ — Cookie and local-storage policy
+- /consent/ — Recording consent notice
+
+## Operational limits
+External transcription, parsing and generation providers are not bundled in the local MVP. Unprocessed sessions remain marked "Awaiting provider" and no transcript or summary is invented.
